@@ -1,8 +1,0 @@
-git clone https://github.com/bookb2244-gif/school-portfolio-.git
-cd school-portfolio-
-
-copy "gpa_calculator_pro_v3-1.html" .
-
-git add .
-git commit -m "เพิ่มโปรเจกต์ GPA Calculator Pro v3.1"
-git push origin main
